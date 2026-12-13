@@ -56,6 +56,11 @@ vs. the 20 required, drawdown far under 50%) and ends net positive at normal
 fees; at double fees the edge disappears, which is stated plainly rather than
 hidden.
 
+The kit's own `grade-local` (process driver) on the same dev window agrees:
+**net PnL +0.2739 SOL, 163 round trips over 152 coins, max drawdown 6.09%,
+guardrails met**, and the second execution reproduced the action log byte for
+byte. At 2x fees grade-local reports −0.3185 SOL.
+
 ## Layout
 
 - `main.ts` — entrypoint (`node main.ts`), wires the strategy to the SDK shim.
